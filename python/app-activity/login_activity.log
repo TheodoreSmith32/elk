@@ -1,0 +1,2 @@
+INFO:root:{"timestamp": "2026-03-05T16:39:44.311918", "username": "theodore", "ip": "192.168.1.10", "status": "SUCCESS", "channel": "mobile_banking"}
+INFO:root:{"timestamp": "2026-03-05T16:39:44.312083", "username": "theodore", "ip": "192.168.1.10", "status": "FAILED", "channel": "mobile_banking"}
