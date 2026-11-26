@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+logs/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Large binaries (download from Elastic instead)
+*.deb
+*.rpm
+*.tar
+*.tar.gz
+*.zip
+
+# Windows / WSL metadata
+*:Zone.Identifier
+Thumbs.db
+Desktop.ini
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
